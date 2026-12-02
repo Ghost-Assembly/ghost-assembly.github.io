@@ -12,7 +12,8 @@ holds the rules that are not obvious from the code.
   the design notes and the source logo out of `docs/`.
 - `docs/.nojekyll` disables Jekyll. Do not remove it.
 - The project docs at `/quickclip/`, `/quickmusic/`, `/quickrem/`, `/quickspot/`,
-  `/quicktiler/` and `/quickts/` are published from those projects' own repositories.
+  `/quicktiler/`, `/quickts/` and `/ghostproxy/` are published from those projects'
+  own repositories.
   Never create `docs/quickrem/` (or any other project name) here — it would collide
   with them.
   GhostDock has no docs site, so it has no slug here; its card is Source only.
