@@ -13,6 +13,7 @@ const projects = [
     { name: 'QuickSpot', slug: 'quickspot', docs: true },
     { name: 'QuickTiler', slug: 'quicktiler', docs: true },
     { name: 'QuickTS', slug: 'quickts', docs: true },
+    { name: 'Ghost Proxy', slug: 'ghostproxy', docs: true },
     { name: 'awsdiag', slug: 'awsdiag', docs: false },
     { name: 'GhostDock', slug: 'ghostdock', docs: false },
 ];
